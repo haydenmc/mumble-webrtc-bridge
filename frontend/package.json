@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "typescript": "^5.5.4",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   },
   "dependencies": {
     "@ricky0123/vad-web": "^0.0.31",
